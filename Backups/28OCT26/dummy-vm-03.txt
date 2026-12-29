@@ -1,0 +1,7 @@
+public class CampaignEmailDto {
+
+    private Set <String> sendTo;
+    private Set <String> ccTo;
+    private String subject;
+    private Campaign campaign;
+}

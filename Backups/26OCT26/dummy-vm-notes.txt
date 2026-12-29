@@ -1,0 +1,1 @@
+This script copy VM 'Notes' value to Computer description & Active Directory Computer Account description and add custom string and Cluster name to it. Example: "VM Notes | VMware :: Cluster" Specifies target Cluster object(s) to get VM Notes from it. Specifies

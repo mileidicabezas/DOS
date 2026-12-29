@@ -1,0 +1,12 @@
+package com.ballistic.velocity.config;
+
+import com.ballistic.velocity.email.EmailManager;
+import com.ballistic.velocity.gzip.GZIPFilter;
+
+/* * * * * * * * * * * * * * * * * *
+ * Note :- BeanConfig Section Done *
+ * * * * * * * * * * * * * * * * * */
+@Configuration
+public class BeanConfig {
+
+}
